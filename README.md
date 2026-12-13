@@ -4,6 +4,10 @@
 
 How much does a tweet classifier gain from adapting a language model to the task? This project explores binary sentiment classification using word vectors, pretrained sentence representations and fine-tuned transformers.
 
+## Where to start
+
+The [organized scripts](clean%20scripts/readme.md) collect the main stages in one folder. Follow [embedding extraction](clean%20scripts/save_embeddings.py) into [classifier selection](clean%20scripts/classifier_optimization.py), or start with [transformer fine-tuning](clean%20scripts/fine_tuning.py). The root notebooks below document individual experiments.
+
 ## Explore the experiments
 
 | Approach | Where to start | What changes |
